@@ -31,3 +31,41 @@
 .photo-viewer img{display:block;width:auto;height:auto;max-width:94vw;max-height:90vh;object-fit:contain}
 .photo-viewer-close{position:absolute;top:14px;inset-inline-end:18px;width:44px;height:44px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(20,40,32,.75);color:white;font-size:30px;line-height:1;cursor:pointer}
 @media(max-width:620px){.hero-copy{inset-inline-start:18px;width:calc(100% - 36px);padding:16px 0}.hero h1{font-size:clamp(26px,7.2vw,34px);line-height:1.16}.hero-lead{margin-bottom:14px}.hero-copy .eyebrow{margin-bottom:8px}.hero-copy .button{min-height:40px}.villa-gallery{gap:6px}.villa-gallery img{min-height:0}.map-frame{height:260px}}
+
+
+/* Larger, higher-contrast type and property details. */
+:root{--ink:#1d2822}
+body{font-size:16px;line-height:1.75}
+.site-nav a{font-size:14px;color:#394a3e}
+.language-switch,.language-switch button{font-size:13px}
+.eyebrow,.eyebrow-dark{font-size:12px;color:#495b4c;line-height:1.5}
+.section-mark{font-size:11px}
+.story-copy p,.section-heading>p,.location-panel>div:first-child>p:last-child{font-size:16px;line-height:1.85;color:#465247}
+.text-link{font-size:14px}
+.button{font-size:15px}
+.villa-description{font-size:17px;line-height:1.85;color:#3e4b41;margin:16px 0 22px}
+.amenities{font-size:15px;line-height:1.9;color:#3f4c42;margin:0 0 24px}
+.specs{gap:10px;margin-bottom:25px}
+.specs span{padding:11px 14px;border:1.5px solid #718272;border-radius:2px;background:rgba(251,250,246,.55);color:#263b2f;font-size:16px;font-weight:600;line-height:1.45}
+.villa-info .button{font-size:15px}
+.contact-copy>p{font-size:16px;line-height:1.8;color:rgba(255,255,255,.9)}
+.contact-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:23px}
+.contact-call{gap:11px;min-height:50px;font-size:15px}
+.contact-call svg,.footer-phone svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.contact-phone{color:#f7f5ef;font-size:18px;font-weight:600;letter-spacing:.02em}
+.site-footer{font-size:14px;color:#465247}
+.footer-phone{display:inline-flex;align-items:center;gap:8px;color:var(--pine);font-size:15px;font-weight:600;letter-spacing:.01em;white-space:nowrap}
+.footer-note{font-size:14px}
+@media(max-width:620px){
+  .site-nav a{font-size:14px}
+  .section-mark{font-size:11px}
+  .villa-description{font-size:16px;line-height:1.8}
+  .amenities{font-size:14px;line-height:1.85}
+  .specs span{font-size:15px;padding:10px 12px}
+  .contact-actions{align-items:flex-start;flex-direction:column;gap:14px}
+  .contact-phone{font-size:18px}
+  .site-footer{row-gap:14px}
+  .footer-phone,.footer-note{width:100%;border-top:1px solid #d8dcd2;padding-top:12px}
+}
+
+.hero .eyebrow{color:rgba(255,255,255,.92)}
