@@ -1,3 +1,3 @@
 [build]
-  command = "rm -rf dist && mkdir -p dist && cp index.html kaya.css app.js manus-routes.json robots.txt dist/ && cp -R assets dist/assets/"
+  command = "rm -rf dist && mkdir -p dist/en && cp index.html kaya.css app.js manus-routes.json robots.txt sitemap.xml dist/ && cp -R assets dist/assets/ && cp en/index.html dist/en/index.html"
   publish = "dist"
