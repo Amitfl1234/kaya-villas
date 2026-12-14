@@ -3,7 +3,9 @@
 
   document.querySelectorAll('[data-lang-choice]').forEach((button) => {
     button.addEventListener('click', () => {
-      const target = button.dataset.langChoice === 'en' ? '/en/' : '/';
+      const language = button.dataset.langChoice === 'en' ? 'en' : 'he';
+      const target = language === 'en' ? '/en/' : '/';
+      try { window.localStorage.setItem('kayaPreferredLanguage', language); } catch {}
       if (window.location.pathname !== target) window.location.assign(target);
     });
   });

@@ -3,6 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    try {
+      if (window.location.pathname === '/' && window.localStorage.getItem('kayaPreferredLanguage') === 'en') {
+        window.location.replace('/en/');
+      }
+    } catch {}
+  </script>
   <meta name="robots" content="index,follow">
   <meta name="description" content="גלו חמש וילות Kaya Villas בקופנגן, מתאילנד: וילה עם בריכה פרטית, סטודיו נעים, לופט וסטודיו מרווח. בחרו את המקום שלכם והזמינו דרך Airbnb.">
   <meta name="keywords" content="Kaya Villas, וילות בקופנגן, לינה בקופנגן, Koh Phangan villas, Thailand">
