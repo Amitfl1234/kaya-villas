@@ -85,3 +85,10 @@ html[dir="rtl"] .villa-info{direction:rtl;text-align:right}
 .villa-distances span{display:block}
 @media(max-width:800px){.villa-reverse{grid-template-columns:minmax(0,1.1fr) minmax(235px,.9fr)}}
 @media(max-width:620px){.villa-reverse{grid-template-areas:"gallery" "info";grid-template-columns:1fr}}
+
+
+/* Prominent Chabad walking-time badge beside each villa label. */
+.villa-topline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.villa-topline .eyebrow-dark{margin:0;font-size:10px;letter-spacing:.08em}
+.chabad-badge{display:inline-flex;align-items:center;gap:4px;padding:4px 7px;border-radius:4px;background:var(--pine);color:#fff;font-size:11.5px;font-weight:700;line-height:1.4;white-space:nowrap}
+@media(max-width:380px){.villa-topline{gap:6px}.villa-topline .eyebrow-dark{font-size:9.5px;letter-spacing:.04em}.chabad-badge{font-size:11px;padding:3px 6px}}
